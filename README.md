@@ -1,7 +1,7 @@
 ## Hi, I'm Noé Debrois
 
-Financial mathematics engineer at **Allianz Trade** (Paris), working on credit risk: risk-based pricing and portfolio
-loss models, CDS hedging research, and explainable machine learning. Double degree **CentraleSupélec** and
+Financial mathematics engineer & data scientist at **Allianz Trade** (Paris), working on credit risk: risk-based pricing and portfolio
+loss models, CDS hedging research, explainable machine learning & Agentic AI. Double degree **CentraleSupélec** and
 **Politecnico di Milano** (MSc Mathematical Engineering, Quantitative Finance).
 
 **Website:** [noedebrois.github.io](https://noedebrois.github.io) · **LinkedIn:**
