@@ -14,6 +14,7 @@ loss models, CDS hedging research, explainable machine learning & Agentic AI. Do
 
 | Project | What it is | Stack |
 |---|---|---|
+| [Portfolio-Management-Tool](https://github.com/NoeDebrois/Portfolio-Management-Tool) | Interactive web app for stocks and government bonds: efficient frontier, CAPM, bond pricing, crisis scenarios and tests on unseen years | Python, Streamlit |
 | [Credit-Derivatives-Statistical-Arbitrage](https://github.com/NoeDebrois/Credit-Derivatives-Statistical-Arbitrage) | Credit pairs trading prototype: iTraxx Crossover vs iBoxx HY, iTraxx Main vs EURO STOXX 50. Cointegration, Kalman filter, regime switching | Python |
 | [Levy-Option-Pricing-Matlab](https://github.com/NoeDebrois/Levy-Option-Pricing-Matlab) | Option pricing under Black–Scholes, Merton, Kou, VG and NIG: Carr–Madan FFT, CONV, Monte Carlo, Longstaff–Schwartz, PDE/PIDE | MATLAB |
 | [CDS-Bootstrap-Matlab](https://github.com/NoeDebrois/CDS-Bootstrap-Matlab) | Discount curve, then survival-probability and hazard-rate curves from CDS spreads (with and without accrual, Jarrow–Turnbull) | MATLAB |
